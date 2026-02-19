@@ -1,0 +1,336 @@
+Ticker,Company,Sector,Industry
+A,Agilent Technologies,Industrials,Scientific Instruments
+AAL,American Airlines Group,Industrials,Passenger Airlines
+ABBV,AbbVie,Health Care,Pharmaceuticals
+ABNB,Airbnb,Consumer Discretionary,Hotels & Online Travel
+ABT,Abbott Laboratories,Health Care,Health Care Equipment
+ACGL,Arch Capital Group,Financials,Reinsurance
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services
+AFG,American Financial Group,Financials,Multi-line Insurance
+AFL,Aflac,Financials,Life & Health Insurance
+AIG,American International Group,Financials,Property & Casualty Insurance
+AIT,Applied Industrial Technologies,Industrials,Trading Companies & Distributors
+AIZ,Assurant,Financials,Multi-line Insurance
+AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers
+ALGN,Align Technology,Health Care,Health Care Supplies
+ALL,Allstate,Financials,Property & Casualty Insurance
+ALLE,Allegion,Industrials,Building Products
+ALLY,Ally Financial,Financials,Consumer Finance
+ALNY,Alnylam Pharmaceuticals,Health Care,Biotechnology
+AME,Ametek,Industrials,Electrical Components & Equipment
+AMG,Affiliated Managers Group,Financials,Asset Management & Custody Banks
+AMGN,Amgen,Health Care,Biotechnology
+AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks
+AMZN,Amazon,Consumer Discretionary,Broadline Retail
+AON,AON,Financials,Insurance Brokers
+AOS,A. O. Smith,Industrials,Building Products
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production
+APO,Apollo Global Management,Financials,Asset Management & Custody Banks
+AR,Antero Resources,Energy,Oil & Gas Exploration & Production
+ARES,Ares Management,Financials,Asset Management & Custody Banks
+AXON,Axon Enterprise,Industrials,Aerospace & Defense
+AXP,American Express,Financials,Consumer Finance
+AYI,Acuity Brands,Industrials,Electrical Components & Equipment
+AZO,AutoZone,Consumer Discretionary,Automotive Retail
+BA,Boeing,Industrials,Aerospace & Defense
+BAC,Bank of America,Financials,Diversified Banks
+BAM,Brookfield Asset Management,Financials,Asset Management & Custody Banks
+BAX,Baxter International,Health Care,Health Care Equipment
+BBY,Best Buy,Consumer Discretionary,Electronics Retail
+BDX,Becton Dickinson,Health Care,Health Care Equipment
+BEN,Franklin Templeton Investments,Financials,Asset Management & Custody Banks
+BIIB,Biogen,Health Care,Biotechnology
+BIO,Bio-Rad Laboratories,Health Care,Life Sciences Tools
+BIRK,Birkenstock,Consumer Discretionary,Footwear
+BJ,BJ's Wholesale Club,Consumer Staples,Warehouse Clubs
+BK,BNY Mellon,Financials,Asset Management & Custody Banks
+BKNG,Booking Holdings,Consumer Discretionary,Hotels & Online Travel
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services
+BLDR,Builders FirstSource,Industrials,Building Products
+BLK,BlackRock,Financials,Asset Management & Custody Banks
+BMRN,BioMarin Pharmaceutical,Health Care,Biotechnology
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals
+BNTX,BioNTech,Health Care,Biotechnology
+BRO,Brown & Brown,Financials,Insurance Brokers
+BSX,Boston Scientific,Health Care,Health Care Equipment
+BX,Blackstone Inc.,Financials,Asset Management & Custody Banks
+C,Citigroup,Financials,Diversified Banks
+CAG,Conagra Brands,Consumer Staples,Packaged Foods
+CAH,Cardinal Health,Health Care,Health Care Distributors
+CARR,Carrier Global,Industrials,Building Products
+CASY,Casey's General Stores,Consumer Staples,Convenience Stores
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment
+CB,Chubb Limited,Financials,Property & Casualty Insurance
+CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data
+CCL,Carnival Corporation,Consumer Discretionary,Cruise Lines
+CELH,Celsius Holdings,Consumer Staples,Soft Drinks
+CFG,Citizens Financial Group,Financials,Regional Banks
+CHD,Church & Dwight,Consumer Staples,Household Products
+CHRD,Chord Energy,Energy,Oil & Gas Exploration & Production
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics
+CI,Cigna,Health Care,Managed Health Care
+CINF,Cincinnati Financial,Financials,Property & Casualty Insurance
+CIVI,Civitas Resources,Energy,Oil & Gas Exploration & Production
+CL,Colgate-Palmolive,Consumer Staples,Personal Care Products
+CLX,Clorox,Consumer Staples,Household Products
+CMA,Comerica,Financials,Diversified Banks
+CME,CME Group,Financials,Financial Exchanges & Data
+CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants
+CNC,Centene,Health Care,Managed Health Care
+COF,Capital One,Financials,Consumer Finance
+COIN,Coinbase,Financials,Crypto Exchange
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production
+COR,Cencora,Health Care,Health Care Distributors
+COST,Costco,Consumer Staples,Hypermarkets & Super Centers
+COTY,Coty,Consumer Staples,Personal Care Products
+CPAY,Corpay,Financials,Transaction & Payment Processing Services
+CPB,Campbell Soup,Consumer Staples,Packaged Foods
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools
+CROX,Crocs,Consumer Discretionary,Footwear
+CSX,CSX Corporation,Industrials,Rail Transportation
+CTAS,Cintas,Industrials,Diversified Support Services
+CTRA,Coterra,Energy,Oil & Gas Exploration & Production
+CVS,CVS Health,Health Care,Health Care Services
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas
+CZR,Caesars Entertainment,Consumer Discretionary,Casinos & Gaming
+DAL,Delta Air Lines,Industrials,Passenger Airlines
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery
+DECK,Deckers Brands,Consumer Discretionary,Footwear
+DG,Dollar General,Consumer Discretionary,Discount Stores
+DGX,Quest Diagnostics,Health Care,Health Care Services
+DHI,D.R. Horton,Consumer Discretionary,Homebuilding
+DHR,Danaher Corporation,Health Care,Life Sciences Tools
+DINO,HF Sinclair,Energy,Oil & Gas Refining & Marketing
+DLTR,Dollar Tree,Consumer Discretionary,Discount Stores
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components
+DPZ,Domino's,Consumer Discretionary,Restaurants
+DRI,Darden Restaurants,Consumer Discretionary,Restaurants
+DVA,DaVita,Health Care,Health Care Facilities
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production
+DXCM,Dexcom,Health Care,Health Care Equipment
+EEFT,Euronet Worldwide,Financials,Transaction & Payment Processing Services
+EG,Everest Group,Financials,Reinsurance
+EL,Estée Lauder,Consumer Staples,Personal Care Products
+ELF,e.l.f. Beauty,Consumer Staples,Personal Care Products
+ELV,Elevance Health,Health Care,Managed Health Care
+EME,Emcor,Industrials,Construction & Engineering
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production
+EQH,Equitable Holdings,Financials,Life & Health Insurance
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment
+EVR,Evercore,Financials,Investment Banking & Brokerage
+EW,Edwards Lifesciences,Health Care,Health Care Equipment
+EXAS,Exact Sciences,Health Care,Biotechnology
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production
+EXPD,Expeditors International,Industrials,Air Freight & Logistics
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production
+FAST,Fastenal,Industrials,Building Products
+FCNCA,First Citizens BancShares,Financials,Regional Banks
+FDS,FactSet,Financials,Financial Exchanges & Data
+FDX,FedEx,Industrials,Air Freight & Logistics
+FICO,Fair Isaac,Financials,Financial Software
+FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services
+FISV,Fiserv,Financials,Transaction & Payment Processing Services
+FITB,Fifth Third Bancorp,Financials,Regional Banks
+FNF,Fidelity National Financial,Financials,Title Insurance
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components
+GAP,Gap Inc.,Consumer Discretionary,Apparel
+GD,General Dynamics,Industrials,Aerospace & Defense
+GE,GE Aerospace,Industrials,Aerospace & Defense
+GILD,Gilead Sciences,Health Care,Biotechnology
+GIS,General Mills,Consumer Staples,Packaged Foods
+GL,Globe Life,Financials,Life & Health Insurance
+GM,General Motors,Consumer Discretionary,Automobile Manufacturers
+GNRC,Generac,Industrials,Electrical Components & Equipment
+GPN,Global Payments,Financials,Transaction & Payment Processing Services
+GS,Goldman Sachs,Financials,Investment Banking & Brokerage
+GWW,W.W. Grainger,Industrials,Trading Companies & Distributors
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services
+HBAN,Huntington Bancshares,Financials,Regional Banks
+HCA,HCA Healthcare,Health Care,Health Care Facilities
+HD,Home Depot,Consumer Discretionary,Home Improvement Retail
+HIG,Hartford (The),Financials,Property & Casualty Insurance
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense
+HLT,Hilton Worldwide,Consumer Discretionary,Hotels
+HOLX,Hologic,Health Care,Health Care Equipment
+HON,Honeywell,Industrials,Industrial Conglomerates
+HOOD,Robinhood Markets,Financials,Brokerage
+HRL,Hormel Foods,Consumer Staples,Packaged Foods
+HSY,Hershey Company,Consumer Staples,Packaged Foods
+HUM,Humana,Financials,Managed Health Care
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense
+IBKR,Interactive Brokers,Financials,Investment Banking & Brokerage
+ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components
+ILMN,Illumina,Health Care,Life Sciences Tools
+INCY,Incyte,Health Care,Biotechnology
+IONS,Ionis Pharmaceuticals,Health Care,Biotechnology
+IQV,IQVIA,Health Care,Life Sciences Tools
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment
+ITT,ITT Inc.,Industrials,Industrial Machinery & Supplies & Components
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components
+IVZ,Invesco,Financials,Asset Management & Custody Banks
+JBHT,J. B. Hunt,Industrials,Cargo Ground Transportation
+JCI,Johnson Controls,Industrials,Building Products
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals
+JPM,JPMorgan Chase,Financials,Diversified Banks
+Jazz,Jazz Pharmaceuticals,Health Care,Pharmaceuticals
+K,Kellanova,Consumer Staples,Packaged Foods
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks
+KEY,Keycorp,Financials,Regional Banks
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods
+KKR,KKR & Co. Inc.,Financials,Asset Management & Custody Banks
+KMB,Kimberly-Clark,Consumer Staples,Household Products
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation
+KO,Coca-Cola,Consumer Staples,Soft Drinks
+KR,Kroger,Consumer Staples,Food Retail
+LCID,Lucid Motors,Consumer Discretionary,Electric Vehicles
+LDOS,Leidos,Industrials,Diversified Support Services
+LEN,Lennar,Consumer Discretionary,Homebuilding
+LH,Labcorp,Health Care,Health Care Services
+LHX,L3Harris Technologies,Industrials,Aerospace & Defense
+LII,Lennox International,Industrials,Building Products
+LLY,Eli Lilly,Health Care,Pharmaceuticals
+LMT,Lockheed Martin,Industrials,Aerospace & Defense
+LNC,Lincoln Financial,Financials,Multi-line Insurance
+LNG,Cheniere Energy,Energy,LNG
+LOW,Lowe's,Consumer Discretionary,Home Improvement Retail
+LPLA,LPL Financial,Financials,Investment Advisory
+LULU,Lululemon Athletica,Consumer Discretionary,Apparel
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming
+MA,Mastercard,Financials,Transaction & Payment Processing Services
+MAR,Marriott International,Consumer Discretionary,Hotels
+MAS,Masco,Industrials,Building Products
+MCD,McDonald's,Consumer Discretionary,Restaurants
+MCK,McKesson Corporation,Health Care,Health Care Distributors
+MCO,Moody's Corporation,Financials,Financial Exchanges & Data
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods
+MDT,Medtronic,Health Care,Health Care Equipment
+MET,Metlife,Financials,Life & Health Insurance
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming
+MKL,Markel,Financials,Reinsurance
+MKTX,MarketAxess,Financials,Financial Exchanges & Data
+MMC,Marsh McLennan,Financials,Insurance Brokers
+MMM,3M,Industrials,Industrial Conglomerates
+MNST,Monster Beverage,Consumer Staples,Soft Drinks
+MO,Altria,Consumer Staples,Tobacco
+MOH,Molina Healthcare,Health Care,Managed Health Care
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing
+MRK,Merck & Co.,Health Care,Pharmaceuticals
+MRNA,Moderna,Health Care,Biotechnology
+MS,Morgan Stanley,Financials,Investment Banking & Brokerage
+MSCI,MSCI,Financials,Financial Exchanges & Data
+MTB,M&T Bank,Financials,Regional Banks
+MTD,Mettler Toledo,Health Care,Life Sciences Tools
+MTDR,Matador Resources,Energy,Oil & Gas Exploration & Production
+NBIX,Neurocrine Biosciences,Health Care,Biotechnology
+NCLH,Norwegian Cruise Line,Consumer Discretionary,Cruise Lines
+NDAQ,Nasdaq Inc.,Financials,Financial Exchanges & Data
+NKE,Nike,Consumer Discretionary,Apparel & Footwear
+NOC,Northrop Grumman,Industrials,Aerospace & Defense
+NOV,NOV Inc.,Energy,Oil & Gas Equipment & Services
+NSC,Norfolk Southern,Industrials,Rail Transportation
+NTRS,Northern Trust,Financials,Asset Management & Custody Banks
+NU,Nubank,Financials,Digital Banking
+NVR,NVR Inc.,Consumer Discretionary,Homebuilding
+ODFL,Old Dominion Freight Line,Industrials,Cargo Ground Transportation
+OGN,Organon,Health Care,Pharmaceuticals
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation
+ONON,On Holding,Consumer Discretionary,Footwear
+ORLY,O'Reilly Auto Parts,Consumer Discretionary,Automotive Retail
+OVV,Ovintiv,Energy,Oil & Gas Exploration & Production
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment
+PEN,Penumbra,Health Care,Health Care Equipment
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Snacks
+PFE,Pfizer,Health Care,Pharmaceuticals
+PFG,Principal Financial Group,Financials,Life & Health Insurance
+PFGC,Performance Food Group,Consumer Staples,Food Distributors
+PG,Procter & Gamble,Consumer Staples,Personal Care Products
+PGR,Progressive Corporation,Financials,Property & Casualty Insurance
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components
+PHM,PulteGroup,Consumer Discretionary,Homebuilding
+PM,Philip Morris International,Consumer Staples,Tobacco
+PNC,PNC Financial Services,Financials,Regional Banks
+PODD,Insulet,Health Care,Health Care Equipment
+PR,Permian Resources,Energy,Oil & Gas Exploration & Production
+PRGO,Perrigo,Health Care,Pharmaceuticals
+PRU,Prudential Financial,Financials,Life & Health Insurance
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing
+PVH,PVH Corp.,Consumer Discretionary,Apparel
+PWR,Quanta Services,Industrials,Construction & Engineering
+PYPL,PayPal,Financials,Transaction & Payment Processing Services
+QSR,Restaurant Brands International,Consumer Discretionary,Restaurants
+RCL,Royal Caribbean Group,Consumer Discretionary,Cruise Lines
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology
+RF,Regions Financial Corporation,Financials,Regional Banks
+RGA,Reinsurance Group of America,Financials,Reinsurance
+RGEN,Repligen,Health Care,Biotechnology
+RIVN,Rivian,Consumer Discretionary,Electric Vehicles
+RJF,Raymond James Financial,Financials,Investment Banking & Brokerage
+RKLB,Rocket Lab,Industrials,Aerospace & Defense
+RL,Ralph Lauren,Consumer Discretionary,Apparel
+RMD,ResMed,Health Care,Health Care Equipment
+RNR,RenaissanceRe,Financials,Reinsurance
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment
+ROL,Rollins Inc.,Industrials,Environmental & Facilities Services
+ROP,Roper Technologies,Industrials,Industrial Conglomerates
+ROST,Ross Stores,Consumer Discretionary,Apparel Retail
+RRC,Range Resources,Energy,Oil & Gas Exploration & Production
+RSG,Republic Services,Industrials,Environmental & Facilities Services
+RTX,RTX Corporation,Industrials,Aerospace & Defense
+SAM,Boston Beer Company,Consumer Staples,Brewers
+SBUX,Starbucks,Consumer Discretionary,Restaurants
+SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage
+SJM,J.M. Smucker,Consumer Staples,Packaged Foods
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services
+SPGI,S&P Global,Financials,Financial Exchanges & Data
+SRPT,Sarepta Therapeutics,Health Care,Biotechnology
+STT,State Street Corporation,Financials,Asset Management & Custody Banks
+STZ,Constellation Brands,Consumer Staples,Beer & Wine
+SYK,Stryker,Health Care,Health Care Equipment
+SYY,Sysco,Consumer Staples,Food Distributors
+TAP,Molson Coors,Consumer Staples,Brewers
+TECH,Bio-Techne,Health Care,Life Sciences Tools
+TEVA,Teva Pharmaceutical,Health Care,Pharmaceuticals
+TFC,Truist Financial,Financials,Regional Banks
+TGT,Target,Consumer Discretionary,General Merchandise
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools
+TROW,T. Rowe Price,Financials,Asset Management & Custody Banks
+TRV,Travelers Companies Inc. (The),Financials,Property & Casualty Insurance
+TSLA,Tesla,Consumer Discretionary,Automobile Manufacturers
+TSN,Tyson Foods,Consumer Staples,Packaged Foods
+TT,Trane Technologies,Industrials,Building Products
+TXRH,Texas Roadhouse,Consumer Discretionary,Restaurants
+TXT,Textron,Industrials,Aerospace & Defense
+UAL,United Airlines Holdings,Industrials,Passenger Airlines
+UHS,Universal Health Services,Health Care,Health Care Facilities
+ULTA,Ulta Beauty,Consumer Discretionary,Specialty Retail
+UNH,UnitedHealth Group,Health Care,Managed Health Care
+UNP,Union Pacific,Industrials,Rail Transportation
+UPS,United Parcel Service,Industrials,Air Freight & Logistics
+URI,United Rentals,Industrials,Trading Companies & Distributors
+USB,U.S. Bancorp,Financials,Regional Banks
+UTHR,United Therapeutics,Health Care,Biotechnology
+V,Visa,Financials,Transaction & Payment Processing Services
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology
+VTRS,Viatris,Health Care,Pharmaceuticals
+WAT,Waters Corporation,Health Care,Life Sciences Tools
+WFC,Wells Fargo,Financials,Diversified Banks
+WING,Wingstop,Consumer Discretionary,Restaurants
+WM,Waste Management,Industrials,Environmental & Facilities Services
+WMT,Walmart,Consumer Staples,Hypermarkets & Super Centers
+WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming
+XOM,ExxonMobil,Energy,Integrated Oil & Gas
+XYL,Xylem,Industrials,Industrial Machinery & Supplies & Components
+YUM,Yum! Brands,Consumer Discretionary,Restaurants
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment
+ZTS,Zoetis,Health Care,Pharmaceuticals

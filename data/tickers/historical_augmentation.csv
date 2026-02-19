@@ -1,0 +1,21 @@
+Ticker,Company,Sector,Industry,Status,Notes
+CHK,Chesapeake Energy,Energy,Oil & Gas Exploration & Production,Bankruptcy,Filed 2020 - major shale player
+APC,Anadarko Petroleum,Energy,Oil & Gas Exploration & Production,Acquired,Bought by OXY in 2019 for $38B
+MRO,Marathon Oil,Energy,Oil & Gas Exploration & Production,Historical,Still exists but restructured
+BHGE,Baker Hughes GE,Energy,Oil & Gas Equipment & Services,Merged,Became BKR
+RIG,Transocean,Energy,Oil & Gas Equipment & Services,Delisted,Offshore drilling collapse
+BSC,Bear Stearns,Financials,Investment Banking,Acquired,JPM acquisition 2008 - $10/share
+LEH,Lehman Brothers,Financials,Investment Banking,Bankruptcy,Sept 2008 - financial crisis
+WM,Washington Mutual,Financials,Savings & Loan,Seized,Largest bank failure in US history
+WB,Wachovia,Financials,Regional Banks,Acquired,Wells Fargo 2008
+CIT,CIT Group,Financials,Consumer Finance,Bankruptcy,2009 - recovered then acquired by First Citizens
+ZION,Zions Bancorporation,Financials,Regional Banks,Historical,Major regional bank through crisis
+SNV,Synovus Financial,Financials,Regional Banks,Historical,Southeast regional bank
+PBCT,People's United Financial,Financials,Regional Banks,Acquired,M&T Bank 2021
+STI,SunTrust Banks,Financials,Regional Banks,Merged,Became Truist (TFC) with BB&T
+BBT,BB&T,Financials,Regional Banks,Merged,Became Truist (TFC) with SunTrust
+GE,General Electric,Industrials,Industrial Conglomerates,Split,Split into GE/GEV/GEHC in 2024
+UTX,United Technologies,Industrials,Aerospace & Defense,Merged,Became RTX (Raytheon merger)
+LLL,L3 Technologies,Industrials,Aerospace & Defense,Merged,Became L3Harris (LHX)
+ARNC,Arconic,Industrials,Aluminum,Spin-off,Alcoa spin-off
+FLR,Fluor Corporation,Industrials,Construction & Engineering,Delisted,Major restructuring

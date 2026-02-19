@@ -1,0 +1,65 @@
+# Spillover-Enhanced Pairs Trading Configuration
+
+# Data Settings
+data:
+  start_date: "2010-01-01"
+  end_date: "2025-12-31"
+  source: "yahoo"
+  
+  filters:
+    min_price: 5.0
+    min_volume: 5000000  # $5M daily
+    min_market_cap: 2000000000  # $2B
+    
+# Pair Selection
+pairs:
+  max_candidates: 5000
+  min_cointegration_pvalue: 0.05
+  max_half_life: 90
+  target_active_pairs: 50
+  
+# Spillover Settings
+spillover:
+  var_lag: 1
+  rolling_window: 60
+  forecast_horizon: 10
+  min_asymmetry: 0.15
+  
+# Regime Detection
+regime:
+  n_states: 3
+  features:
+    - total_spillover_index
+    - vix_level
+    - credit_spread
+    - term_spread
+    
+# Trading Rules
+trading:
+  entry_zscore: 2.0
+  exit_zscore: 0.0
+  stop_loss_zscore: 3.0
+  max_holding_period: 60
+  
+  position_sizing:
+    target_vol: 0.10
+    max_position_pct: 0.05
+    max_sector_pct: 0.25
+    
+  costs:
+    commission_bps: 10  # 10 bps per trade
+    slippage_bps: 5     # 5 bps slippage
+    borrow_rate: 0.005  # 50 bps annual for shorts
+
+# ML Settings
+ml:
+  model: "lightgbm"
+  prob_threshold: 0.70
+  cv_folds: 5
+  
+  lgbm_params:
+    objective: "binary"
+    num_leaves: 31
+    max_depth: 6
+    reg_alpha: 0.2
+    reg_lambda: 0.1

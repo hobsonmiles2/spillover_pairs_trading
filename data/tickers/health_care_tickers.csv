@@ -1,0 +1,68 @@
+Ticker,Company,Sector,Industry
+ABBV,AbbVie,Health Care,Pharmaceuticals
+ABT,Abbott Laboratories,Health Care,Health Care Equipment
+ALGN,Align Technology,Health Care,Health Care Supplies
+ALNY,Alnylam Pharmaceuticals,Health Care,Biotechnology
+AMGN,Amgen,Health Care,Biotechnology
+BAX,Baxter International,Health Care,Health Care Equipment
+BDX,Becton Dickinson,Health Care,Health Care Equipment
+BIIB,Biogen,Health Care,Biotechnology
+BIO,Bio-Rad Laboratories,Health Care,Life Sciences Tools
+BMRN,BioMarin Pharmaceutical,Health Care,Biotechnology
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals
+BNTX,BioNTech,Health Care,Biotechnology
+BSX,Boston Scientific,Health Care,Health Care Equipment
+CAH,Cardinal Health,Health Care,Health Care Distributors
+CI,Cigna,Health Care,Managed Health Care
+CNC,Centene,Health Care,Managed Health Care
+COR,Cencora,Health Care,Health Care Distributors
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools
+CVS,CVS Health,Health Care,Health Care Services
+DGX,Quest Diagnostics,Health Care,Health Care Services
+DHR,Danaher Corporation,Health Care,Life Sciences Tools
+DVA,DaVita,Health Care,Health Care Facilities
+DXCM,Dexcom,Health Care,Health Care Equipment
+ELV,Elevance Health,Health Care,Managed Health Care
+EW,Edwards Lifesciences,Health Care,Health Care Equipment
+EXAS,Exact Sciences,Health Care,Biotechnology
+GILD,Gilead Sciences,Health Care,Biotechnology
+HCA,HCA Healthcare,Health Care,Health Care Facilities
+HOLX,Hologic,Health Care,Health Care Equipment
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment
+ILMN,Illumina,Health Care,Life Sciences Tools
+INCY,Incyte,Health Care,Biotechnology
+IONS,Ionis Pharmaceuticals,Health Care,Biotechnology
+IQV,IQVIA,Health Care,Life Sciences Tools
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals
+Jazz,Jazz Pharmaceuticals,Health Care,Pharmaceuticals
+LH,Labcorp,Health Care,Health Care Services
+LLY,Eli Lilly,Health Care,Pharmaceuticals
+MCK,McKesson Corporation,Health Care,Health Care Distributors
+MDT,Medtronic,Health Care,Health Care Equipment
+MOH,Molina Healthcare,Health Care,Managed Health Care
+MRK,Merck & Co.,Health Care,Pharmaceuticals
+MRNA,Moderna,Health Care,Biotechnology
+MTD,Mettler Toledo,Health Care,Life Sciences Tools
+NBIX,Neurocrine Biosciences,Health Care,Biotechnology
+OGN,Organon,Health Care,Pharmaceuticals
+PEN,Penumbra,Health Care,Health Care Equipment
+PFE,Pfizer,Health Care,Pharmaceuticals
+PODD,Insulet,Health Care,Health Care Equipment
+PRGO,Perrigo,Health Care,Pharmaceuticals
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology
+RGEN,Repligen,Health Care,Biotechnology
+RMD,ResMed,Health Care,Health Care Equipment
+SRPT,Sarepta Therapeutics,Health Care,Biotechnology
+SYK,Stryker,Health Care,Health Care Equipment
+TECH,Bio-Techne,Health Care,Life Sciences Tools
+TEVA,Teva Pharmaceutical,Health Care,Pharmaceuticals
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools
+UHS,Universal Health Services,Health Care,Health Care Facilities
+UNH,UnitedHealth Group,Health Care,Managed Health Care
+UTHR,United Therapeutics,Health Care,Biotechnology
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology
+VTRS,Viatris,Health Care,Pharmaceuticals
+WAT,Waters Corporation,Health Care,Life Sciences Tools
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment
+ZTS,Zoetis,Health Care,Pharmaceuticals

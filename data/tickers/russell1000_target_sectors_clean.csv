@@ -1,0 +1,185 @@
+Ticker,Company,Sector,Industry
+MMM,3M,Industrials,Industrial Conglomerates
+A,Agilent Technologies,Industrials,Scientific Instruments
+AAL,American Airlines Group,Industrials,Passenger Airlines
+ACGL,Arch Capital Group,Financials,Reinsurance
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services
+AFG,American Financial Group,Financials,Multi-line Insurance
+AFL,Aflac,Financials,Life & Health Insurance
+AIG,American International Group,Financials,Property & Casualty Insurance
+AIT,Applied Industrial Technologies,Industrials,Trading Companies & Distributors
+AIZ,Assurant,Financials,Multi-line Insurance
+AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers
+ALL,Allstate,Financials,Property & Casualty Insurance
+ALLE,Allegion,Industrials,Building Products
+ALLY,Ally Financial,Financials,Consumer Finance
+AME,Ametek,Industrials,Electrical Components & Equipment
+AMG,Affiliated Managers Group,Financials,Asset Management & Custody Banks
+AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks
+AON,AON,Financials,Insurance Brokers
+AOS,A. O. Smith,Industrials,Building Products
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production
+APO,Apollo Global Management,Financials,Asset Management & Custody Banks
+AR,Antero Resources,Energy,Oil & Gas Exploration & Production
+ARES,Ares Management,Financials,Asset Management & Custody Banks
+AXON,Axon Enterprise,Industrials,Aerospace & Defense
+AXP,American Express,Financials,Consumer Finance
+AYI,Acuity Brands,Industrials,Electrical Components & Equipment
+BA,Boeing,Industrials,Aerospace & Defense
+BAC,Bank of America,Financials,Diversified Banks
+BAM,Brookfield Asset Management,Financials,Asset Management & Custody Banks
+BEN,Franklin Templeton Investments,Financials,Asset Management & Custody Banks
+BK,BNY Mellon,Financials,Asset Management & Custody Banks
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services
+BLDR,Builders FirstSource,Industrials,Building Products
+BLK,BlackRock,Financials,Asset Management & Custody Banks
+BRO,Brown & Brown,Financials,Insurance Brokers
+BX,Blackstone Inc.,Financials,Asset Management & Custody Banks
+C,Citigroup,Financials,Diversified Banks
+CARR,Carrier Global,Industrials,Building Products
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment
+CB,Chubb Limited,Financials,Property & Casualty Insurance
+CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data
+CFG,Citizens Financial Group,Financials,Regional Banks
+CHRD,Chord Energy,Energy,Oil & Gas Exploration & Production
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics
+CINF,Cincinnati Financial,Financials,Property & Casualty Insurance
+CIVI,Civitas Resources,Energy,Oil & Gas Exploration & Production
+CMA,Comerica,Financials,Diversified Banks
+CME,CME Group,Financials,Financial Exchanges & Data
+COF,Capital One,Financials,Consumer Finance
+COIN,Coinbase,Financials,Crypto Exchange
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production
+CPAY,Corpay,Financials,Transaction & Payment Processing Services
+CSX,CSX Corporation,Industrials,Rail Transportation
+CTAS,Cintas,Industrials,Diversified Support Services
+CTRA,Coterra,Energy,Oil & Gas Exploration & Production
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas
+DAL,Delta Air Lines,Industrials,Passenger Airlines
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery
+DINO,HF Sinclair,Energy,Oil & Gas Refining & Marketing
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production
+EEFT,Euronet Worldwide,Financials,Transaction & Payment Processing Services
+EG,Everest Group,Financials,Reinsurance
+EME,Emcor,Industrials,Construction & Engineering
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production
+EQH,Equitable Holdings,Financials,Life & Health Insurance
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment
+EVR,Evercore,Financials,Investment Banking & Brokerage
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production
+EXPD,Expeditors International,Industrials,Air Freight & Logistics
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production
+FAST,Fastenal,Industrials,Building Products
+FCNCA,First Citizens BancShares,Financials,Regional Banks
+FDS,FactSet,Financials,Financial Exchanges & Data
+FDX,FedEx,Industrials,Air Freight & Logistics
+FICO,Fair Isaac,Financials,Financial Software
+FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services
+FISV,Fiserv,Financials,Transaction & Payment Processing Services
+FITB,Fifth Third Bancorp,Financials,Regional Banks
+FNF,Fidelity National Financial,Financials,Title Insurance
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components
+GD,General Dynamics,Industrials,Aerospace & Defense
+GE,GE Aerospace,Industrials,Aerospace & Defense
+GL,Globe Life,Financials,Life & Health Insurance
+GNRC,Generac,Industrials,Electrical Components & Equipment
+GPN,Global Payments,Financials,Transaction & Payment Processing Services
+GS,Goldman Sachs,Financials,Investment Banking & Brokerage
+GWW,W.W. Grainger,Industrials,Trading Companies & Distributors
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services
+HBAN,Huntington Bancshares,Financials,Regional Banks
+HIG,Hartford (The),Financials,Property & Casualty Insurance
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense
+HON,Honeywell,Industrials,Industrial Conglomerates
+HOOD,Robinhood Markets,Financials,Brokerage
+HUM,Humana,Financials,Managed Health Care
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense
+IBKR,Interactive Brokers,Financials,Investment Banking & Brokerage
+ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components
+ITT,ITT Inc.,Industrials,Industrial Machinery & Supplies & Components
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components
+IVZ,Invesco,Financials,Asset Management & Custody Banks
+JBHT,J. B. Hunt,Industrials,Cargo Ground Transportation
+JCI,Johnson Controls,Industrials,Building Products
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services
+JPM,JPMorgan Chase,Financials,Diversified Banks
+KEY,Keycorp,Financials,Regional Banks
+KKR,KKR & Co. Inc.,Financials,Asset Management & Custody Banks
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation
+LHX,L3Harris Technologies,Industrials,Aerospace & Defense
+LDOS,Leidos,Industrials,Diversified Support Services
+LHX,L3Harris,Industrials,Aerospace & Defense
+LII,Lennox International,Industrials,Building Products
+LMT,Lockheed Martin,Industrials,Aerospace & Defense
+LNC,Lincoln Financial,Financials,Multi-line Insurance
+LNG,Cheniere Energy,Energy,LNG
+LPLA,LPL Financial,Financials,Investment Advisory
+MA,Mastercard,Financials,Transaction & Payment Processing Services
+MAS,Masco,Industrials,Building Products
+MCO,Moody's Corporation,Financials,Financial Exchanges & Data
+MET,Metlife,Financials,Life & Health Insurance
+MKL,Markel,Financials,Reinsurance
+MKTX,MarketAxess,Financials,Financial Exchanges & Data
+MMC,Marsh McLennan,Financials,Insurance Brokers
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing
+MS,Morgan Stanley,Financials,Investment Banking & Brokerage
+MSCI,MSCI,Financials,Financial Exchanges & Data
+MTB,M&T Bank,Financials,Regional Banks
+MTDR,Matador Resources,Energy,Oil & Gas Exploration & Production
+NDAQ,Nasdaq Inc.,Financials,Financial Exchanges & Data
+NOC,Northrop Grumman,Industrials,Aerospace & Defense
+NOV,NOV Inc.,Energy,Oil & Gas Equipment & Services
+NSC,Norfolk Southern,Industrials,Rail Transportation
+NTRS,Northern Trust,Financials,Asset Management & Custody Banks
+NU,Nubank,Financials,Digital Banking
+ODFL,Old Dominion Freight Line,Industrials,Cargo Ground Transportation
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation
+OVV,Ovintiv,Energy,Oil & Gas Exploration & Production
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment
+PFG,Principal Financial Group,Financials,Life & Health Insurance
+PGR,Progressive Corporation,Financials,Property & Casualty Insurance
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components
+PNC,PNC Financial Services,Financials,Regional Banks
+PR,Permian Resources,Energy,Oil & Gas Exploration & Production
+PRU,Prudential Financial,Financials,Life & Health Insurance
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing
+PWR,Quanta Services,Industrials,Construction & Engineering
+PYPL,PayPal,Financials,Transaction & Payment Processing Services
+RF,Regions Financial Corporation,Financials,Regional Banks
+RGA,Reinsurance Group of America,Financials,Reinsurance
+RJF,Raymond James Financial,Financials,Investment Banking & Brokerage
+RKLB,Rocket Lab,Industrials,Aerospace & Defense
+RNR,RenaissanceRe,Financials,Reinsurance
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment
+ROL,Rollins Inc.,Industrials,Environmental & Facilities Services
+ROP,Roper Technologies,Industrials,Industrial Conglomerates
+RRC,Range Resources,Energy,Oil & Gas Exploration & Production
+RSG,Republic Services,Industrials,Environmental & Facilities Services
+RTX,RTX Corporation,Industrials,Aerospace & Defense
+SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services
+SPGI,S&P Global,Financials,Financial Exchanges & Data
+STT,State Street Corporation,Financials,Asset Management & Custody Banks
+TFC,Truist Financial,Financials,Regional Banks
+TROW,T. Rowe Price,Financials,Asset Management & Custody Banks
+TRV,Travelers Companies Inc. (The),Financials,Property & Casualty Insurance
+TT,Trane Technologies,Industrials,Building Products
+TXT,Textron,Industrials,Aerospace & Defense
+UAL,United Airlines Holdings,Industrials,Passenger Airlines
+UNP,Union Pacific,Industrials,Rail Transportation
+UPS,United Parcel Service,Industrials,Air Freight & Logistics
+URI,United Rentals,Industrials,Trading Companies & Distributors
+USB,U.S. Bancorp,Financials,Regional Banks
+V,Visa,Financials,Transaction & Payment Processing Services
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing
+WFC,Wells Fargo,Financials,Diversified Banks
+WM,Waste Management,Industrials,Environmental & Facilities Services
+WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance
+XOM,ExxonMobil,Energy,Integrated Oil & Gas
+XYL,Xylem,Industrials,Industrial Machinery & Supplies & Components
